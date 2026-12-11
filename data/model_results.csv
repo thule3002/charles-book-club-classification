@@ -1,0 +1,7 @@
+technique,predictor_set,parameters,accuracy_pct,buyers_caught_of_135,false_positives,precision_pct,recall_pct,f1_pct,roc_auc
+Decision tree,Best subset (10),"criterion=gini, max_leaf_nodes=10",91.5,5,6,45.5,3.7,6.9,0.59
+Decision tree,RFM only (3),"criterion=gini, max_leaf_nodes=5",91.4,0,3,0.0,0.0,0.0,0.51
+Neural network,Best subset (10),"hidden_layer_sizes=(9,), activation=logistic, solver=lbfgs",90.9,3,13,18.8,2.2,4.0,
+Neural network,RFM only (3),"hidden_layer_sizes=(5,), activation=logistic, solver=lbfgs",91.6,0,0,0.0,0.0,0.0,
+Logistic regression,Best subset (10),"solver=liblinear, C=1.0, StandardScaler",91.6,0,0,0.0,0.0,0.0,0.64
+Logistic regression,RFM only (3),"solver=liblinear, C=1.0, StandardScaler",91.6,0,0,0.0,0.0,0.0,0.61
